@@ -25,6 +25,33 @@ Automatic semi solid dispenser
 |Storage|Minimum of a litre|
 |Sensing of palm|Sensors|
 
+## 1.3 Client’s objectives
+|Sl.No|Objectives|
+|-----|----------|
+|01|Machine should be automatic|
+|02|Machine should be user friendly|
+|03|Response has to be quick|
+|04|Refilling of semisolid material has to be easy|
+|05|Machine should be portable|
+
+### Problem definition version 1.1
+Design a machine which is automatic and also has to be quick. It has to be portable. Refilling of semisolid material should be easy thus making the machine a user friendly one.
+
+## 1.4 Constraints
+Design a machine which is automatic and also has to be quick. It has to be portable. Refilling of semisolid material should be easy thus making the machine a user friendly one.
+
+### Problem definition 1.2
+The machine’s making cost must not exceed 4000 rupees. Also the machine must not weigh more than 2 kgs and has to have the storage of a minimum of a lire of dispense material.
+
+## 1.5 Functions
+1.Sense palm.
+2.Indication when the machine is ready.
+3.Indication when the refill is required.
+
+### Problem definition version 1.3
+The device should be able to sense the user’s palm. The machine has to indicate if its ready. Also, the device has to inform for a refill.
+
+
 
 
 
