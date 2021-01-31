@@ -16,5 +16,15 @@ Automatic semi solid dispenser
 |11.How much should it weigh?|Not more than 2kgs|Constraint
 |12.Should it be attached to a place?|It has to be portable|Objective|
 
+## 1.2 Requirements of customer and observations based on survey
+|Observation and from Lit.Survey|Requirements|
+|-------------------------------|------------|
+|Weight of the machine|Not more than 2 kgs and machine has to be portable|
+|Cost|Should not exceed Rs.4000|
+|Timing|Machine has to be quick|
+|Storage|Minimum of a litre|
+|Sensing of palm|Sensors|
+
+
 
 
