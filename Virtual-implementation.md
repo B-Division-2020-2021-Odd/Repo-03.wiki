@@ -18,4 +18,6 @@
 |5|Cantainer|Glass|1 litre capacity|1|-|
 |6|Housing of micro controller|Acrylic sheet|(10*10*10)cm|1|Laser cutting|
 |7|LED|-|Red colour|1|-|
-
+|8|Container grip platform|Acrylic sheet|To hold container|1|Laser cutting|
+|9|Stable platform|Acrylic sheet|Supports container at the base|1|Laser cutting|
+|10|Moving platform|Acrylic sheet|Press and release of dispenser nozzle|1|Laser cutting|
