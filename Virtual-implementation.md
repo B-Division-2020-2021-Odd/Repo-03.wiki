@@ -6,7 +6,6 @@
 ## Flow Chart
 ![flow chart 12](https://user-images.githubusercontent.com/76861224/110570726-67109580-817c-11eb-9b38-1c0d46281115.jpg)
 
-![flow chart of entire system](https://user-images.githubusercontent.com/76861224/110109508-91a4cc00-7dd3-11eb-912c-be5fa9d47ee4.jpg)
 ## Bill of Materials(BOM)
 
 |SI.No|Part Name|Material with which the part is made up of|**Specifications of the part** |Quentity required|Fabrication process if needed|
