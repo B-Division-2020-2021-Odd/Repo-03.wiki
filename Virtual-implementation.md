@@ -20,3 +20,6 @@
 |8|Container grip platform|Acrylic sheet|To hold container|1|Laser cutting|
 |9|Stable platform|Acrylic sheet|Supports container at the base|1|Laser cutting|
 |10|Moving platform|Acrylic sheet|Press and release of dispenser nozzle|1|Laser cutting|
+
+## ASSEMBLY OF THE 3D MODEL
+![](https://user-images.githubusercontent.com/76804924/110572396-501f7280-817f-11eb-9a04-640047ca46f3.png)
